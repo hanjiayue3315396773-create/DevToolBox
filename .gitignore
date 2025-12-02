@@ -1,0 +1,11 @@
+# Dependencies
+/node_modules
+
+# Build files
+/dist
+/build
+/out
+
+# Other
+.DS_Store
+npm-debug.log

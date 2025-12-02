@@ -1,0 +1,6 @@
+
+> developer-toolbox@1.0.0 dev:electron
+> cross-env NODE_ENV=development electron .
+
+[13028:1202/043044.429958:ERROR:ozone_platform_x11.cc(240)] Missing X server or $DISPLAY
+[13028:1202/043044.430057:ERROR:env.cc(257)] The platform failed to initialize.  Exiting.
